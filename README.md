@@ -79,4 +79,4 @@ Built from the official Perfex CRM Classic 3.x docs (Module as Payment Gateway, 
 1. Bump the version in the plugin's own files and add a `## <version>` section to `CHANGELOG.md`; the workflow stops without it.
 2. Push a tag `v<version>`, for example `v1.0.1`. The workflow uploads `plugins/perfex/<version>/perfex-<version>.zip` (never overwritten), refreshes `plugins/perfex/latest/perfex.zip`, and creates a GitHub release with the zip and the changelog section.
 
-To check a build first, run the workflow by hand (Actions > release > Run workflow) with a version; "Dry run" is on by default. The bucket secrets `S3_ENDPOINT`, `S3_BUCKET`, `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` are organization secrets of `nocustpay`; the `cdn` environment holds the variable `S3_REGION`.
+To check a build first, run the workflow by hand (Actions > release > Run workflow) with a version; "Dry run" is on by default. The bucket secrets `S3_ENDPOINT`, `S3_BUCKET`, `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` are organization secrets of `nocustpay`; the region defaults to `sg`.
